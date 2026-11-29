@@ -5435,6 +5435,60 @@
         "via": "buffer"
       },
       "ts": "2026-11-27T22:41:09"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "C5Qk-pezL6I",
+      "source_title": "Linux Automation Explained: Bash Scripts, cron and systemd Timers",
+      "source_channel": "\ud835\udde6\ud835\ude01\ud835\uddee\ud835\uddff\ud835\uddd6\ud835\uddfc\ud835\uddf1\ud835\uddf2 \ud835\uddde\ud835\uddf5",
+      "source_url": "https://www.youtube.com/watch?v=C5Qk-pezL6I",
+      "clip_index": 0,
+      "clip_title": "Why You Should Automate With Bash Scripts Instead of Manual Work",
+      "job_id": "463ad431-a375-45f5-a421-cc6e4325fe7d",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b0c9d8b7409e3e862b506ef",
+        "via": "buffer"
+      },
+      "ts": "2026-11-29T21:48:05"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "C5Qk-pezL6I",
+      "source_title": "Linux Automation Explained: Bash Scripts, cron and systemd Timers",
+      "source_channel": "\ud835\udde6\ud835\ude01\ud835\uddee\ud835\uddff\ud835\uddd6\ud835\uddfc\ud835\uddf1\ud835\uddf2 \ud835\uddde\ud835\uddf5",
+      "source_url": "https://www.youtube.com/watch?v=C5Qk-pezL6I",
+      "clip_index": 1,
+      "clip_title": "Cron vs SystemD Timers: Which Scheduler Should You Use?",
+      "job_id": "463ad431-a375-45f5-a421-cc6e4325fe7d",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b0c9d9b7409e3e862b509f6",
+        "via": "buffer"
+      },
+      "ts": "2026-11-29T21:48:21"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "C5Qk-pezL6I",
+      "source_title": "Linux Automation Explained: Bash Scripts, cron and systemd Timers",
+      "source_channel": "\ud835\udde6\ud835\ude01\ud835\uddee\ud835\uddff\ud835\uddd6\ud835\uddfc\ud835\uddf1\ud835\uddf2 \ud835\uddde\ud835\uddf5",
+      "source_url": "https://www.youtube.com/watch?v=C5Qk-pezL6I",
+      "clip_index": 2,
+      "clip_title": "4 Mistakes That Break Your Automation Scripts",
+      "job_id": "463ad431-a375-45f5-a421-cc6e4325fe7d",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b0c9dac7409e3e862b5127b",
+        "via": "buffer"
+      },
+      "ts": "2026-11-29T21:48:38"
     }
   ],
   "channels": {
@@ -5689,6 +5743,13 @@
       "clips_kept": 3,
       "clips_rejected": 0,
       "last_seen": "2026-11-27T22:40:17"
+    },
+    "UCdx2cU2_cSmjstDS34SdrFQ": {
+      "name": "\ud835\udde6\ud835\ude01\ud835\uddee\ud835\uddff\ud835\uddd6\ud835\uddfc\ud835\uddf1\ud835\uddf2 \ud835\uddde\ud835\uddf5",
+      "sources_used": 1,
+      "clips_kept": 3,
+      "clips_rejected": 0,
+      "last_seen": "2026-11-29T21:47:48"
     }
   }
 }
