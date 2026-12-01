@@ -5489,6 +5489,60 @@
         "via": "buffer"
       },
       "ts": "2026-11-29T21:48:38"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "02hUsZlKJQk",
+      "source_title": "What is Rust Language",
+      "source_channel": "Tejiyami",
+      "source_url": "https://www.youtube.com/watch?v=02hUsZlKJQk",
+      "clip_index": 0,
+      "clip_title": "How Function Data Moves to Heap Memory: Visualized",
+      "job_id": "1230bfc3-1db5-47a6-83bf-3b31560ed31c",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b0e4eb8ea667602cb88a364",
+        "via": "buffer"
+      },
+      "ts": "2026-12-01T04:36:18"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "02hUsZlKJQk",
+      "source_title": "What is Rust Language",
+      "source_channel": "Tejiyami",
+      "source_url": "https://www.youtube.com/watch?v=02hUsZlKJQk",
+      "clip_index": 1,
+      "clip_title": "How to Use Shared Pointers in C++: Memory Management Explained",
+      "job_id": "1230bfc3-1db5-47a6-83bf-3b31560ed31c",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b0e4ecaea667602cb88a7cd",
+        "via": "buffer"
+      },
+      "ts": "2026-12-01T04:36:36"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "02hUsZlKJQk",
+      "source_title": "What is Rust Language",
+      "source_channel": "Tejiyami",
+      "source_url": "https://www.youtube.com/watch?v=02hUsZlKJQk",
+      "clip_index": 2,
+      "clip_title": "How Rust Ownership Actually Works Under The Hood",
+      "job_id": "1230bfc3-1db5-47a6-83bf-3b31560ed31c",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b0e4edb48bc0a8b6edd9363",
+        "via": "buffer"
+      },
+      "ts": "2026-12-01T04:36:53"
     }
   ],
   "channels": {
@@ -5750,6 +5804,13 @@
       "clips_kept": 3,
       "clips_rejected": 0,
       "last_seen": "2026-11-29T21:47:48"
+    },
+    "UCevdmnWaR0436Jlz_0B2qgw": {
+      "name": "Tejiyami",
+      "sources_used": 1,
+      "clips_kept": 3,
+      "clips_rejected": 0,
+      "last_seen": "2026-12-01T04:36:01"
     }
   }
 }
