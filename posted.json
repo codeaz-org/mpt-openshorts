@@ -5543,6 +5543,68 @@
         "via": "buffer"
       },
       "ts": "2026-12-01T04:36:53"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "IJbuMMZz3Ng",
+      "source_title": "Pirate Devs are Porting GTA 6 to PC Before Rockstar",
+      "source_channel": "Mental Outlaw",
+      "error": "Job 19df5666-c720-409b-ab24-fd9646a0990e failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-02T12:20:16"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ep1Fyta2U7c",
+      "source_title": "My $15 Flock Detector Can See Humans Through Walls (It's CRAZY)",
+      "source_channel": "Talking Sasquach",
+      "source_url": "https://www.youtube.com/watch?v=ep1Fyta2U7c",
+      "clip_index": 0,
+      "clip_title": "How to detect and track unknown Apple AirTags with this custom interface",
+      "job_id": "40418b0a-64d9-4ee9-9f66-4b47374f4247",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b100f71a025ae277b9619bf",
+        "via": "buffer"
+      },
+      "ts": "2026-12-02T12:30:52"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ep1Fyta2U7c",
+      "source_title": "My $15 Flock Detector Can See Humans Through Walls (It's CRAZY)",
+      "source_channel": "Talking Sasquach",
+      "source_url": "https://www.youtube.com/watch?v=ep1Fyta2U7c",
+      "clip_index": 1,
+      "clip_title": "How Shiny Encounters and D20 Dice Work in Squatchwatch",
+      "job_id": "40418b0a-64d9-4ee9-9f66-4b47374f4247",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b100f8be982dcd4e4817168",
+        "via": "buffer"
+      },
+      "ts": "2026-12-02T12:31:18"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ep1Fyta2U7c",
+      "source_title": "My $15 Flock Detector Can See Humans Through Walls (It's CRAZY)",
+      "source_channel": "Talking Sasquach",
+      "source_url": "https://www.youtube.com/watch?v=ep1Fyta2U7c",
+      "clip_index": 2,
+      "clip_title": "I Fixed a Bug That Made My Device Silent for 23 Days",
+      "job_id": "40418b0a-64d9-4ee9-9f66-4b47374f4247",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b100fa22aec3e7dab9c7247",
+        "via": "buffer"
+      },
+      "ts": "2026-12-02T12:31:40"
     }
   ],
   "channels": {
@@ -5555,10 +5617,10 @@
     },
     "UCUoJk48pujh29p8zLsnD5PQ": {
       "name": "Talking Sasquach",
-      "sources_used": 4,
-      "clips_kept": 12,
+      "sources_used": 5,
+      "clips_kept": 15,
       "clips_rejected": 0,
-      "last_seen": "2026-11-09T23:47:22"
+      "last_seen": "2026-12-02T12:30:31"
     },
     "UCHkYOD-3fZbuGhwsADBd9ZQ": {
       "name": "Lawrence Systems",
