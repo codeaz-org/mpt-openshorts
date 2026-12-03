@@ -5605,6 +5605,142 @@
         "via": "buffer"
       },
       "ts": "2026-12-02T12:31:40"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "sNhwulKsO4w",
+      "source_title": "Meta Muse GOT INSANE NEW Features!",
+      "source_channel": "The Tech Girl",
+      "error": "Job 3f94ea08-8629-4c84-bc0f-0d335a010d71 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:24:48"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "HBYNKFkvDbE",
+      "source_title": "Arch Linux, Hyprland & The HyDE Project - PERFECTION?",
+      "source_channel": "TechHeart",
+      "error": "Job dfd8bfc3-4c88-419f-9ac5-08d6e9b8d06a failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:30:23"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "3Pdi_iY3XHw",
+      "source_title": "Dotfiles Season 1 Episode 1: Scripted Installation",
+      "source_channel": "Rehan Daphedar",
+      "error": "Job b97d8f10-a6d0-4d47-bf90-c692d99d9cbb failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:33:47"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Vd5AACp6GG0",
+      "source_title": "Neovide Is A Graphical Neovim Client Written In Rust",
+      "source_channel": "DistroTube",
+      "error": "Job ffe94f9e-1bf9-4f18-805f-d9fc3da91273 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:37:41"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "om2ZzN-WAyc",
+      "source_title": "What's New in NixOS 26.11? Everything You Need to Know Before Upgrading.",
+      "source_channel": "Linux Network",
+      "error": "Job d75498d0-c7bc-4420-8954-00e487305fb1 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:41:56"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "mcTA4kxAxbU",
+      "source_title": "The new Homelab - Part 3: Monitoring",
+      "source_channel": "TripleWho?",
+      "error": "Job 0088c3ee-e779-4e8a-b8d3-96cb18e322a9 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:46:41"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "b-e8qi1-xCs",
+      "source_title": "My i3wm Setup in Manjaro Linux",
+      "source_channel": "Budiman JoJo",
+      "error": "Job 3fb5ba18-ba70-4385-8fce-b3361fd18ff0 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:51:46"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "v2S18Xf2PRo",
+      "source_title": "Ultimate Starship Shell Prompt Setup From Scratch",
+      "source_channel": "Henry Misc",
+      "error": "Job eb5b07e1-654c-4941-a5a9-2cba7fa503b1 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T16:55:40"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "eow125xV5-c",
+      "source_title": "Learn Bootstrap in less than 20 minutes - Responsive Website Tutorial",
+      "source_channel": "Raddy",
+      "error": "Job 794047d5-e8e6-4c14-b9f5-1849bdf00cf6 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:00:57"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Tm0m4xuVVtc",
+      "source_title": "I Finally Fixed AI Slop (i wish someone showed me this before)",
+      "source_channel": "Create With AI",
+      "error": "Job 3265c197-0558-4fbd-80ae-ec43d6f2aabf failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:06:02"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "hKeG3TbvUjo",
+      "source_title": "Linux Mint 27 \"Adrien\" Beta: Everything New end How to Enable Wayland",
+      "source_channel": "Linux Network",
+      "error": "Job 73d93ba3-ac7d-4eb0-9dc6-55d25c8be19d failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:10:37"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "m62UCkdQ8Ck",
+      "source_title": "Configuring Neovim With Lua (It's Easy!)",
+      "source_channel": "DistroTube",
+      "error": "Job a20f49b3-4e24-44c9-ba11-67290b2a9a2c failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:16:04"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "NwDDqvLO9XM",
+      "source_title": "My Neovim Setup for 2026: The Ultimate Deep Dive",
+      "source_channel": "CodeOps HQ",
+      "error": "Job 6e214afa-6dec-4580-b944-e95bd5de8fd3 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:20:39"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "0C81V_-wUMw",
+      "source_title": "New Fractal Define Mini C - Build + Review!",
+      "source_channel": "Paul's Hardware",
+      "error": "Job eb623ec5-9e28-4fea-a764-08b49ba5fff9 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:25:05"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "4iKclCWkgyk",
+      "source_title": "How I Use NixOS Home Manager",
+      "source_channel": "The Linux Cast",
+      "error": "Job cc592f50-1893-4b21-a82c-2f6a84568fc7 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:30:21"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "IobijoroGE0",
+      "source_title": "How to Configure Neovim for Python in 2025",
+      "source_channel": "Henry Misc",
+      "error": "Job c734f8f3-074a-41ad-b2b2-92561fd33632 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:34:56"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "6Jgl5wphD00",
+      "source_title": "I Finally Made TMUX Look Amazing (No Plugins)",
+      "source_channel": "Henry Misc",
+      "error": "Job 19c93ca7-cc00-4228-85ee-80b23f995978 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
+      "ts": "2026-12-03T17:39:02"
     }
   ],
   "channels": {
