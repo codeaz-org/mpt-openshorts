@@ -6045,6 +6045,206 @@
       "source_channel": "Lawrence Systems",
       "error": "Job 39013487-e614-4617-b58a-d5ff3095ba09 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
       "ts": "2026-12-16T07:33:06"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "m63yxWR1EUk",
+      "source_title": "Proxmox Beginner Guide: Set It Up Right From Day One",
+      "source_channel": "Mackey Tech",
+      "error": "Job dc716f38-f1e0-4fcf-83b3-552937cc2c7e failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:06:44"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "h_KKClJdtWU",
+      "source_title": "Nano Banana 3 vs ChatGPT Images: Which FREE AI Edits Better?",
+      "source_channel": "The Tech Girl",
+      "error": "Job 15ba9db4-6fa3-44ef-a580-1024a6c79a51 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:07:39"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "oKOFSTg0wTw",
+      "source_title": "The Biggest Linux Gaming News of the Year",
+      "source_channel": "Linux Network Lab",
+      "error": "Job f26a68d4-84fd-44d7-b181-b8f8d8c58420 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:09:14"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "SupTrbH-UM0",
+      "source_title": "The $7,500 AI Mini PC Trap? NVIDIA RTX Spark Local LLM Audit",
+      "source_channel": "Deep Learning Done Dirt Cheap",
+      "error": "Job 947211e8-125c-4f6f-8f53-12c8488ae9a7 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac Source has burned-in subtitles (7/12 frames) \u2014 trimming below 84% so only our captions show. | Process failed with exit code 1",
+      "ts": "2026-12-16T22:10:00"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "fovB_qIWpsw",
+      "source_title": "Cat6 Cable Run Install - Home Network Wall Fishing - How To",
+      "source_channel": "Ultimate Tech Hub",
+      "error": "Job 1f8e2d04-ddf8-442d-afd4-6515bb6f5eee failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (4/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:11:36"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "DGKO9E4UH-M",
+      "source_title": "I Built My Own Netflix! | Jellyfin Media Server on TrueNAS",
+      "source_channel": "PRATT & TECH BOX",
+      "error": "Job abcd9eed-6b7b-4aed-ad1f-dcabb7375be4 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (3/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:12:31"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "_2GQgrAnYmM",
+      "source_title": "DEF CON SG1 - PSV - Scale the Pyramid: Automating Malware Analysis w Karton & MCPs - Ng Yoon Yik",
+      "source_channel": "DEFCONConference",
+      "error": "Job b5a42a05-a912-418d-9f4a-c6ad487cb8cb failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:13:18"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "FUFWGhuHwh8",
+      "source_title": "How To Run AI On Raspberry Pi 5 With Ollama",
+      "source_channel": "Jake Grim",
+      "error": "Job b52daf04-6553-4176-938e-2b37c2477c23 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:14:23"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "HikbkxF0G-o",
+      "source_title": "Open-Source LLMs, Key Papers and Research Directions | LLMs from Zero Part 6 | EEDHA",
+      "source_channel": "Dr. Hazoor Ahmad (EEDHA)",
+      "error": "Job 416811d9-91dd-4966-a641-a0aa09066fa7 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:14:58"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "SSLGa0LjTrA",
+      "source_title": "How to Setup Self Hosted Bitwarden",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 28ccacc2-39df-4fba-8b69-d67704879292 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:16:04"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "0UlHnGHaTA4",
+      "source_title": "I Built a Help Desk Home Lab for $0",
+      "source_channel": "Corey Does Tech",
+      "error": "Job 80074579-cf24-4456-ad7f-0effc849b98f failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (3/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:16:59"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "5IinFgGAsRs",
+      "source_title": "Homelab / Office Lab Open Source Virtualization XCP-NG & Proxmox Compared",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 75d301f1-e72b-47ff-a65d-6f389f6b8284 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:17:44"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "7u7lZQQZm2s",
+      "source_title": "Banggood One Netbook A1 Review and Carvera Benchtop CNC Sneak Peek!",
+      "source_channel": "Naomi Wu",
+      "error": "Job 4f07ff91-a7a7-4337-8a5b-01214a75706a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:18:40"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "dTEJ8OWQ__M",
+      "source_title": "How to Securely Access Your Home server From Anywhere | Inbound VPN with WIRE GUARD on StartWRT",
+      "source_channel": "ForrestHODL",
+      "error": "Job ddc107f8-d3ac-43a2-8178-6f0da4377617 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:19:26"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "n-t-tXF-3IA",
+      "source_title": "Natron VFX is Dead: A Warning for New VFX Artists",
+      "source_channel": "Gear Solid",
+      "error": "Job f4a639dc-3f44-4695-bebe-94219fdd1201 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:20:22"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "bsRnh_brggM",
+      "source_title": "Every LLM in Emacs, with gptel",
+      "source_channel": "karthink",
+      "error": "Job bb7e96f8-38a5-4558-a1b6-4943781e9dbb failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:21:18"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "CiSzWayhuyA",
+      "source_title": "Proxmox: VM vs LXC. Which Should You Use and Why?",
+      "source_channel": "Mackey Tech",
+      "error": "Job 799f00e6-7c67-4785-95e4-46926a8c20ef failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:22:14"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ju9loeXNVW0",
+      "source_title": "Setting up *Your Own* Git Server",
+      "source_channel": "Luke Smith",
+      "error": "Job 6351b905-12fe-4539-a7cd-aa526b423ac8 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:23:09"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "RqmfZz04Se8",
+      "source_title": "Intel Processor N100 + Intel UHD Graphics Xe 24EUs | 10 Games Gameplay Test",
+      "source_channel": "Team Pandory",
+      "error": "Job c37a7d7c-bb85-4d51-a448-6cfc18ca536e failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (2/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:24:25"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "iGUdMke-Ao4",
+      "source_title": "Smart Home Automation: The Ultimate Beginner's Guide",
+      "source_channel": "yoyoTech",
+      "error": "Job 8453f05f-1281-41c3-8414-a24ed89b27e1 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (2/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:25:10"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "fyQ1shPNPNY",
+      "source_title": "Stop Trusting Cloud Password Managers: Self-Host Vaultwarden on your home start9 server",
+      "source_channel": "ForrestHODL",
+      "error": "Job a9c377fa-ee0f-4adc-9e94-01e2f2bae7ea failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:26:06"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "12sq868K5zs",
+      "source_title": "Intel Core i5-12450H Gameplay Benchmarks [10 Games Tested]",
+      "source_channel": "Team Pandory",
+      "error": "Job 86cb2ebf-7290-48cc-8d83-c7e273289a3a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:27:22"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "EeNKSde88tU",
+      "source_title": "TP-LINK OMADA - Comprehensive Setup Guide (2023) HOME NETWORKING",
+      "source_channel": "Ultimate Tech Hub",
+      "error": "Job 057161ca-56c6-42a9-979d-28b7df9f0498 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (2/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:28:18"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "1zTgrPP4CoU",
+      "source_title": "How To Setup Immich on TrueNAS",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 95db6b39-fe81-4018-be4c-24d4c65ac33e failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:29:13"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "-_S9JtK8TI8",
+      "source_title": "How To Setup Unattended Upgrades On Proxmox",
+      "source_channel": "Peter Tech Wing It",
+      "error": "Job 8161c613-b5a3-48da-abb7-e1a38b65666b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T22:29:59"
     }
   ],
   "channels": {
