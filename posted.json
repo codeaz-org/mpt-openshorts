@@ -5741,6 +5741,310 @@
       "source_channel": "Henry Misc",
       "error": "Job 19c93ca7-cc00-4228-85ee-80b23f995978 failed: raise RuntimeError( | RuntimeError: Clip detection failed \u2014 the AI model did not return usable clips for this video. | Process failed with exit code 1",
       "ts": "2026-12-03T17:39:02"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ov---WKefnQ",
+      "source_title": "Zorin OS 18.2: The Easiest Way Off Windows?",
+      "source_channel": "Linux Network Lab",
+      "error": "Job 3aaa9a1e-679f-49cb-ac24-b66387145acd failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:00:35"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "6uUC309oUdg",
+      "source_title": "Is This Debian Distro Better Than Arch?",
+      "source_channel": "NaFleziz",
+      "error": "Job fe379764-3acb-4bee-adb0-dff0846750a1 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:01:21"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "oFLlzdnjqpE",
+      "source_title": "I Built an INSANE 3D Animated Website Using Claude (i wish someone showed me this before)",
+      "source_channel": "Create With AI",
+      "error": "Job a35fd01e-726e-4e0e-b2f6-0569bda62b2c failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:02:37"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "KuWE6wj9g0g",
+      "source_title": "Flipper Zero Bhool Jao! Ghar Par Hacking Tools Banao, Bilkul Free!",
+      "source_channel": "Masterjstech ",
+      "error": "Job 472d0b92-5124-4ac6-9d72-93a94abbcbaf failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac Source has burned-in subtitles (9/11 frames) \u2014 trimming below 76% so only our captions show. | Process failed with exit code 1",
+      "ts": "2026-12-16T07:03:44"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "lqfrKSNZsx0",
+      "source_title": "This USB Exploit Makes Your Linux Password Useless",
+      "source_channel": "Mental Outlaw",
+      "error": "Job ecebd69a-d881-41f8-a885-f21a62d3f716 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:04:28"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Ank6HXpMZIA",
+      "source_title": "The Truth About Malware You Need to Know! (Advent of Cyber Day 14)",
+      "source_channel": "Talking Sasquach",
+      "error": "Job 1004df7b-1a28-4f77-a375-0edc43b4b58f failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:05:23"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "4KiuwwDx0sQ",
+      "source_title": "TrueNAS 27 Now Has Built-in S3, WebShare File Manager, and Fusion Pools",
+      "source_channel": "Lawrence Systems",
+      "error": "Job e0c3a7bf-24dd-4996-876d-3db2f2c34f55 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:06:07"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ghz5sBj943c",
+      "source_title": "37 Jobs AI Can Do on Your Own Computer",
+      "source_channel": "Manolo Remiddi",
+      "error": "Job 67fcc536-1dff-4ffe-8b55-8adb00328b9a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:07:02"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "DH7k4TRbTHM",
+      "source_title": "YouTube Sucks Now...For Viewers And Creators!",
+      "source_channel": "DistroTube",
+      "error": "Job 36677354-9a28-4047-ac78-df1b3ce3b49e failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:07:56"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "55ugFn6RxnQ",
+      "source_title": "I Tried The MeowKit : Did It Actually Deliver?",
+      "source_channel": "Talking Sasquach",
+      "error": "Job ad46601b-2882-4f20-b52a-4d4688d9e922 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:08:50"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "aJELcmyV__0",
+      "source_title": "A Quick First Look At The Ladybird Browser",
+      "source_channel": "DistroTube",
+      "error": "Job 7269ed40-96a4-438c-931f-edb42590b0c2 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:09:35"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "cYzYXhMZmFk",
+      "source_title": "Make Stunning Animations in CLAUDE and ChatGPT by Just Typing",
+      "source_channel": "The Tech Girl",
+      "error": "Job 10e50461-07c6-427d-b620-4dae8651874d failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:10:29"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "vw40PfOUiOg",
+      "source_title": "I Built an App Without Coding! Google Antigravity Tutorial",
+      "source_channel": "The Tech Girl",
+      "error": "Job c04795a8-3ed5-4687-afdc-c0cdbd9d65a9 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:11:14"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "uLfX_F8CAFM",
+      "source_title": "11,000 Watts of Solar, Watched by Home Assistant",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 8fb94b62-84c1-44b7-8bac-aa6b5a737e96 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:12:08"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "VEJYyVEUzSw",
+      "source_title": "Busybox Static For All Your Devices",
+      "source_channel": "Kris Occhipinti",
+      "error": "Job 7032fd4e-68ea-4072-ab2d-9cd82efb67f9 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:12:42"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "1mnZeu0hoG8",
+      "source_title": "Ubuntu 26.10 Is No Longer for You",
+      "source_channel": "Renegade Bit",
+      "error": "Job a63179d9-5bb1-4c0b-81cb-9ad86c5bbc68 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (9/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:13:27"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "FPYF5tKyrLk",
+      "source_title": "How To Switch to Linux (From Windows)",
+      "source_channel": "Mental Outlaw",
+      "error": "Job 8a833c2d-396a-41c2-bc7d-be935413872b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:14:11"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Z-9wSfQWZOs",
+      "source_title": "I Gave ChatGPT & Claude Access to 9,000+ Apps Using Zapier MCP",
+      "source_channel": "The Tech Girl",
+      "error": "Job e898ad5c-b686-4800-961e-e36c5ec66483 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:14:57"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "qUpdHF69BQY",
+      "source_title": "Top 5 Linux Distros For Older Hardware",
+      "source_channel": "DistroTube",
+      "error": "Job 881cb26c-8b5c-4f7f-a180-5a96501c8990 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:15:42"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "JwudRbgLTNQ",
+      "source_title": "Ly -  A Nerd's Display Manager",
+      "source_channel": "The Linux Cast",
+      "error": "Job c4a2d468-8934-4261-b0ef-3cd90ecef8a4 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:16:29"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "1fuOWSpmFxE",
+      "source_title": "KDE Plasma 6.8.4 Fixes Crashes, Flicker, and Freezes",
+      "source_channel": "Linux Network Lab",
+      "error": "Job 03e5c1be-ab06-44d3-a681-b6e8c4b02bc8 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (2/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:17:14"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "d-tCVQYDQFc",
+      "source_title": "Polaroid 110a (4x5 Mod)",
+      "source_channel": "grainydays",
+      "error": "Job 9b19e686-b16f-4d3a-9b28-d787a0357b43 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:18:10"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "wlNg-k3DPxI",
+      "source_title": "[Archlinux + Meta Quest 3 via Steam Link] Fallout New Vegas VR Mod",
+      "source_channel": "Linux Games Beyond Reality",
+      "error": "Job 523caf6d-8428-441b-ba7c-493240269d7d failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (3/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:19:35"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "EUJlVYggR1Y",
+      "source_title": "How to get started with VS Code",
+      "source_channel": "Kevin Powell",
+      "error": "Job eaed02b2-d843-4174-87de-65765aa4829f failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:20:22"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "-dEuXTMzRKs",
+      "source_title": "Using Pacman on Arch Linux: Everything you need to know",
+      "source_channel": "Luke Smith",
+      "error": "Job 455aca06-9f5c-4606-bdea-3f0a43f1c23b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:21:29"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "79UImvGueV0",
+      "source_title": "Nuclear Music Streaming App For Windows, Mac, Linux",
+      "source_channel": "DistroTube",
+      "error": "Job 46cf78c7-eb11-45fc-816b-575003390e62 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:22:25"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "EJprg6EDgQ8",
+      "source_title": "The First Linux Desktop Written by an AI",
+      "source_channel": "Renegade Bit",
+      "error": "Job 720ab3af-5528-49b4-a312-c64ecca97fb7 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:23:11"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "SVc6n5aOzy0",
+      "source_title": "One EASY TRICK to Feel Superior to Arch Linux Users!",
+      "source_channel": "Luke Smith",
+      "error": "Job 3ac17881-6efa-4905-9dc1-19e6b580317a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:23:57"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "AXZVsdMGp00",
+      "source_title": "CachyOS August 2026: The Update Arch Users Wish They Had",
+      "source_channel": "Linux Network Lab",
+      "error": "Job 15d35db0-a6ea-4bd7-bc09-fda0edd94f37 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:24:43"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "-1Zml21Lhi8",
+      "source_title": "The Easiest Way to Build and Embed Web Maps with QGIS",
+      "source_channel": "PlayWithQGIS",
+      "error": "Job 9670e7f6-7bc6-47f0-81b2-3de14d9c2677 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:25:38"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "98BZF8KmN8Y",
+      "source_title": "Kobra S1 Max Part 2: They're Sending A Replacement",
+      "source_channel": "Tony Kramer (TKMakes)",
+      "error": "Job a85951c3-29cf-4491-8cdb-429357d7e44b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:26:34"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "R4RwAm3woeo",
+      "source_title": "KDE a Linux Desktop for Windows Users",
+      "source_channel": "Mental Outlaw",
+      "error": "Job ea38e9e9-2f72-4b60-8e08-4159b960f680 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:27:30"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Vq0hs7LeZtg",
+      "source_title": "XpPen Artist Pro 27 Gen2 - review on GNU/Linux",
+      "source_channel": "David Revoy - Webcomic Creator",
+      "error": "Job 57266597-5a6b-4644-af28-9106484a84a2 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (2/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:28:46"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "kEuE_VxjY78",
+      "source_title": "Why Do So Many YouTubers Run Arch Rather Than Mint?",
+      "source_channel": "DistroTube",
+      "error": "Job 78677ffb-2d7e-4f7c-bf97-ec20f174788b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (12/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:29:53"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "sZh5x_zVrbI",
+      "source_title": "How To Build Award-Winning 3D-Animated Website Using Claude",
+      "source_channel": "Create With AI",
+      "error": "Job 2e6c0f8d-0934-4738-a593-64a170c04ca1 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (9/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:30:49"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "vpVVq7S6lO4",
+      "source_title": "Bitwarden Open Source Password Manager Review Part 2: Forms, Security & Docker Dependencies",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 4e6ea5f0-a85e-4069-8bef-23b4935bedd7 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:31:44"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "JMmgqJRniK4",
+      "source_title": "SQLite Database For Beginners",
+      "source_channel": "Kris Occhipinti",
+      "error": "Job af8d484e-02b5-48cf-9c82-e0ddda7e112c failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:32:20"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "l6eiM92PwIQ",
+      "source_title": "TrueNAS: A Step-by-Step Guide to Dataset and Share Permissions",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 39013487-e614-4617-b58a-d5ff3095ba09 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-16T07:33:06"
     }
   ],
   "channels": {
