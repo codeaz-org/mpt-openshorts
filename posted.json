@@ -6245,6 +6245,30 @@
       "source_channel": "Peter Tech Wing It",
       "error": "Job 8161c613-b5a3-48da-abb7-e1a38b65666b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
       "ts": "2026-12-16T22:29:59"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "OUbEeJOxjyw",
+      "source_title": "Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude",
+      "source_channel": "Duncan Rogoff | Learn Claude Code",
+      "error": "Job b00160ad-65a7-48b5-86a5-329bea3b4f84 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] OUbEeJOxjyw: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-17T18:53:56"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "VsCaSQaEyRY",
+      "source_title": "I Stopped Using Claude Code. Here's What Replaced It.",
+      "source_channel": "Charlie Automates",
+      "error": "Job 7e3a34e6-7a5a-451b-ad9a-76fdd0044f97 timed out after 3600s",
+      "ts": "2026-12-17T19:54:00"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "-JKcagMntts",
+      "source_title": "30K vs 61M Tokens: AgentTools and Engineering Productivity at Scale",
+      "source_channel": "FINOS",
+      "error": "Job b8f0dacb-1814-41d3-8812-40b7172a55ae failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-17T20:09:23"
     }
   ],
   "channels": {
