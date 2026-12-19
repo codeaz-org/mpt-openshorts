@@ -6445,6 +6445,222 @@
       "source_channel": "DistroTube",
       "error": "Job 44da4779-a05c-4c3a-b658-e098f529aced failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] 1ILZevPGgJw: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
       "ts": "2026-12-18T18:54:13"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "FU46cMrMa4s",
+      "source_title": "Linux Mint 27 \"Adrien\" Hands-On: Cinnamon 6.8, Wayland and New Apps",
+      "source_channel": "DistroScreens - Linux Desktop Tours & History",
+      "error": "Job b597dc36-8de5-4715-a5e6-01198b1b43d6 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:07:39"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "BEPeqw7lRsc",
+      "source_title": "How to Use Minimodem on a IP Camera",
+      "source_channel": "Kris Occhipinti",
+      "error": "Job 6da97686-d639-4dd6-84a3-3f44ff8db6a3 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:08:37"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "oDoJACqdqIE",
+      "source_title": "A.I. Love Dolls?  The Most Disturbing Thing I've Ever Seen!",
+      "source_channel": "DistroTube",
+      "error": "Job 3ca0531c-b493-4920-a383-bb67d0ce3cac failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac Source has burned-in subtitles (9/12 frames) \u2014 trimming below 87% so only our captions show. | Process failed with exit code 1",
+      "ts": "2026-12-19T18:09:54"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "3XPLnCKb-Yc",
+      "source_title": "This AI Video Generator Is Scarily Realistic!",
+      "source_channel": "The Tech Girl",
+      "error": "Job 6ffdf5b4-47de-4950-8961-a328488b17fb failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:10:49"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ZPHm5bceJ1s",
+      "source_title": "The Countdown to Q-Day: When Encryption Breaks",
+      "source_channel": "Mental Outlaw",
+      "error": "Job c56b28ed-0e68-446f-a3da-c79633575d44 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:11:36"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "6wO7SKT4PFU",
+      "source_title": "Running Space Flight Software on a Raspberry Pi (Rocinante Flight Software Part 3/3)",
+      "source_channel": "Build a CubeSat",
+      "error": "Job 662457af-7d82-4e62-a27f-b3751f582d52 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:12:34"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "iLiI_IRedhI",
+      "source_title": "ROS and Raspberry Pi for Beginners | Tutorial #0 - Topics Packages RosMaster",
+      "source_channel": "Tiziano Fiorenzani",
+      "error": "Job c1651adb-f95c-485b-a47e-64fd4d5223ac failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:13:30"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Qry3aKCByRo",
+      "source_title": "I Tried Building a Fully Automated AI Animation Studio",
+      "source_channel": "AI Tools Quest",
+      "error": "Job 82816f94-1291-4c84-9ada-a4648d0a79d5 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:14:35"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "4tE-9A1B7AY",
+      "source_title": "Open Source and Easy to use Raspberry Pi Digital Signage System",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 90745156-6bf4-4510-a80d-8701e5dda324 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:15:31"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ZTwfj-jbPCA",
+      "source_title": "[1CB] Linux Permissions & Programming Basics - Lecture - Segment 5 / 6",
+      "source_channel": "Stephen Piccolo",
+      "error": "Job 5580fe88-cef1-48ff-a80b-4a82400d148f failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: \r[download] Got error: HTTPSConnection(host='rr4---sn-2oh0j5-5w.googlevideo.com', port=443): Failed to resolve 'rr4---sn-2oh0j5-5w.googlevideo.com' ([Errno -2] Name or service not known). Giving up after 10 retries | Process failed with exit code 1",
+      "ts": "2026-12-19T18:16:07"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "j8wdu5VTozs",
+      "source_title": "How to Use Google Antigravity Better than 99% of People! (8 hacks)",
+      "source_channel": "Duncan Rogoff | Learn Claude Code",
+      "error": "Job 52986b07-c240-486f-ac7d-92747f59aa07 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:16:53"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "1KhZGIWvYzQ",
+      "source_title": "Using the Claude AI Tutor for Digital Systems Design with VHDL | Further VHDL #2",
+      "source_channel": "John Williams",
+      "error": "Job e240f5cd-393d-42cb-9d1e-b05770eb18a7 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:17:49"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Wry2get_RRc",
+      "source_title": "STRIDE Threat Modeling using Microsoft Threat Modeling Tool",
+      "source_channel": "Z. Cliffe Schreuders",
+      "error": "Job 6377efde-b228-49d8-93ca-d03f20d567b8 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:18:35"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "qj4TD2Tdd08",
+      "source_title": "CinePi - The Open Source Cinema Camera",
+      "source_channel": "Mental Outlaw",
+      "error": "Job 213ac65b-e1ed-4c5c-9b5f-504feacbef1a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (2/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:19:41"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "4LtGRuz2JkQ",
+      "source_title": "Event-Driven Serverless Chat Architecture on AWS | React, TypeScript, Node.js, Python & Terraform",
+      "source_channel": "Abhradip Paul",
+      "error": "Job d7bde0ca-588c-4220-92a0-e3bd461dea48 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:20:38"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "LV6Juz0xcrY",
+      "source_title": "OpenClaw Use Cases that are Actually Helpful! (ClawdBot)",
+      "source_channel": "Duncan Rogoff | Learn Claude Code",
+      "error": "Job eee8206a-e45b-452e-8df5-cf9c9d8dab07 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:21:34"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Wwr201XHDME",
+      "source_title": "PiCAST 2.0 (Chromecast-like project) - Setup, Start, & CAST for Raspberry Pi & Linux",
+      "source_channel": "Let's Build!",
+      "error": "Job f1264cfa-15db-4b9d-b65d-65e96d47b5b9 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:22:20"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "zDYSf_IGZJM",
+      "source_title": "I Told Claude to \"Fix UI Design\" 100 Times (HOLY SH*T, it was INSANE)",
+      "source_channel": "Create With AI",
+      "error": "Job a9f591ae-fc4a-40a8-8ff5-654bfc659c66 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:23:25"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "OA1ypNc38Qw",
+      "source_title": "[1BB] Working with Files in Linux - Lecture - Segment 14 / 14",
+      "source_channel": "Stephen Piccolo",
+      "error": "Job 834773dd-71aa-4974-9750-2434a7acd499 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:24:01"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "g2guSWrU8vE",
+      "source_title": "My Cat Got a Job! (ESP32 Pet Door Alert)",
+      "source_channel": "CMozMaker",
+      "error": "Job ed4c9f9a-c4e2-42e5-9b91-27615c0ffcf3 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:25:08"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "q-nmj2Vh6zc",
+      "source_title": "[1CB] Linux Permissions & Programming Basics - Lecture - Segment 1 / 6",
+      "source_channel": "Stephen Piccolo",
+      "error": "Job 579ce156-9b7d-4cf6-adab-049df77fa600 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: \r[download] Got error: HTTPSConnection(host='rr4---sn-2oh0j5-5c.googlevideo.com', port=443): Failed to resolve 'rr4---sn-2oh0j5-5c.googlevideo.com' ([Errno -2] Name or service not known). Giving up after 10 retries | Process failed with exit code 1",
+      "ts": "2026-12-19T18:25:34"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "TaDfgx24D6w",
+      "source_title": "How I Used Claude AI to Get 5 Interview Calls in 1 Week (F1 OPT Job Search)",
+      "source_channel": "Chandu Kongara",
+      "error": "Job a360a912-8ec1-4035-8b68-3b8d77ca1e41 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:26:40"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "tDq6RIIhIlc",
+      "source_title": "Turning an ONNX Model into a HEF for Inference on The Raspberry Pi AI Hat+",
+      "source_channel": "L_Escalante",
+      "error": "Job 449680a8-0b6c-48f2-ba4b-26689d92d716 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: \r[download] Got error: HTTPSConnection(host='rr2---sn-2oh0j5-53.googlevideo.com', port=443): Failed to resolve 'rr2---sn-2oh0j5-53.googlevideo.com' ([Errno -2] Name or service not known). Giving up after 10 retries | Process failed with exit code 1",
+      "ts": "2026-12-19T18:27:06"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "WKpCrvwyXB8",
+      "source_title": "How to Transplant Your ChatGPT Brain into Claude (AI Memory Transfer)",
+      "source_channel": "Eliot Prince",
+      "error": "Job d571349c-68ac-4ad4-b064-0fe90ed2d27a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:28:02"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "b5RI-tdtyE0",
+      "source_title": "How to Control AI Video Camera Moves with Claude + Blender (Seedance 2.5 on Artlist)",
+      "source_channel": "Artlist",
+      "error": "Job 1838c009-07e3-4101-9750-0e46a3cda13e failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:28:59"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "J95_wPhQrr4",
+      "source_title": "I Let Claude Hunt Bugs  Can It Make $$$",
+      "source_channel": "AI Tools Quest",
+      "error": "Job 1b004493-80ad-4d99-b59c-521696177a40 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:30:25"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "7nHlSjuu8qA",
+      "source_title": "Immich the perfect backup for your phone photo and videos! Step by step using docker compose on OMV.",
+      "source_channel": "Rob ExplainsTech",
+      "error": "Job 2ef7bdbb-7b07-4681-a39c-15a8a1f43f31 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-19T18:31:10"
     }
   ],
   "channels": {
