@@ -6661,6 +6661,174 @@
       "source_channel": "Rob ExplainsTech",
       "error": "Job 2ef7bdbb-7b07-4681-a39c-15a8a1f43f31 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
       "ts": "2026-12-19T18:31:10"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "_wgYk7LJwHU",
+      "source_title": "Linux Mint 27: The Best Mint Release in Years?",
+      "source_channel": "Linux Network Lab",
+      "error": "Job 325dd061-ddde-4f38-8712-4609cc216b88 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:13:11"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "sRPBKlDMt0A",
+      "source_title": "The Context Window Trap: Cut Local LLM VRAM by 70% (KV Cache Benchmark)",
+      "source_channel": "Deep Learning Done Dirt Cheap",
+      "error": "Job 299868f8-ad66-49b5-990c-72ce53f3022e failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac Source has burned-in subtitles (11/11 frames) \u2014 trimming below 85% so only our captions show. | Process failed with exit code 1",
+      "ts": "2026-12-20T18:13:57"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "KrnfLh1aIxI",
+      "source_title": "File transfer from Local system to AWS Windows machine and Linux  machine || #aws #cloudcomputing",
+      "source_channel": "Vardhan Vanga",
+      "error": "Job ee8a6db1-90ce-4649-9977-0e1808ea1646 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac Source has burned-in subtitles (11/12 frames) \u2014 trimming below 87% so only our captions show. | Process failed with exit code 1",
+      "ts": "2026-12-20T18:17:22"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "hMSByvFHOro",
+      "source_title": "Terminal vs. Bash vs. Command line vs. Prompt",
+      "source_channel": "Luke Smith",
+      "error": "Job 4af0938a-f4e3-4c8c-bfaa-b11aaddbaa81 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:18:18"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "p0KKBmfiVl0",
+      "source_title": "Never say \"If\" writing a Bash script! (Exit codes & logical operators)",
+      "source_channel": "Luke Smith",
+      "error": "Job 4726b496-5845-4d44-b46a-1c41514cd1e4 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:19:13"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "oN-1y4ZhuH4",
+      "source_title": "AMD Ryzen 7 7840HS Gameplay Benchmarks [21 Games Tested]",
+      "source_channel": "Team Pandory",
+      "error": "Job 44827889-e122-4565-9882-8775fd6072a1 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:22:19"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "C2a7jJTh3kU",
+      "source_title": "FISH (Friendly Interactive Shell) by Bash Boomer",
+      "source_channel": "Luke Smith",
+      "error": "Job 33a924aa-b0de-4fca-94e6-3c1c3b12703a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:23:05"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "5fLW5Q5ODiE",
+      "source_title": "Improving Load Performance - Chrome DevTools 101",
+      "source_channel": "Chrome for Developers",
+      "error": "Job 95497ec9-6a26-4fea-9430-c79f601f02eb failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:24:00"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "iWCcXfGHpRs",
+      "source_title": "NVIDIA GeForce MX150 [Laptop] - GTA V (Benchmark + Gameplay)",
+      "source_channel": "LaptopMedia",
+      "error": "Job de011a23-3c13-4aff-9c37-4a57ff6b446c failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:26:55"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "UnbmwxYi18I",
+      "source_title": "Bash is Bloated!",
+      "source_channel": "Luke Smith",
+      "error": "Job 667b320b-ed02-4470-92e9-9ab3eb771360 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:27:31"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "ICce-CWxzbQ",
+      "source_title": "AMD Ryzen 7 7735HS + AMD Radeon 680M | 10 Games Test [Gaming Benchmarks]",
+      "source_channel": "Team Pandory",
+      "error": "Job acf15fc0-cf98-44a8-bf5e-e23ec7d5462a failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: \r[download] Got error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018). Giving up after 10 retries | Process failed with exit code 1",
+      "ts": "2026-12-20T18:32:36"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "R9m723tAurA",
+      "source_title": "dmenu: Your own Custom Script Menus!",
+      "source_channel": "Luke Smith",
+      "error": "Job 34399576-60c4-4009-a0e9-2c49cf3a4e36 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:33:12"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "EG0LhIfmUSo",
+      "source_title": "React Developer Tools | Debugging & Error Handling in React JS in Hindi #25",
+      "source_channel": "Thapa Technical",
+      "error": "Job b6e2f790-8e89-43b6-af55-20e179a7fd3a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:34:47"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "n7-yIuVccrc",
+      "source_title": "AMD Ryzen 7 8845HS MORE Gameplay Benchmarks [12 Games Tested]",
+      "source_channel": "Team Pandory",
+      "error": "Job 35311fec-5da7-4383-a02d-c9d1982e9b04 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: \r[download] Got error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018). Giving up after 10 retries | Process failed with exit code 1",
+      "ts": "2026-12-20T18:39:53"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "4G_cthFZeJ8",
+      "source_title": "Transform Your Scripts With Bash Simple Curses",
+      "source_channel": "DistroTube",
+      "error": "Job 64802139-e9a7-4b1e-97f6-5b7c4bd4746c failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: \r[download] Got error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018). Giving up after 10 retries | Process failed with exit code 1",
+      "ts": "2026-12-20T18:44:57"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "L1f_DW2r6Ow",
+      "source_title": "HUGE Game Test / AMD Ryzen 5 6600H Gaming Benchmarks [w/ Radeon 660M onboard GPU]",
+      "source_channel": "Team Pandory",
+      "error": "Job 9a8484df-935a-426a-9d26-f10a6a6b598f failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (2/11 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:46:12"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "dh4z1RxpyGQ",
+      "source_title": "Shell Basics   Writing a Shell Script   Linux Tutorial 5",
+      "source_channel": "Kris Occhipinti",
+      "error": "Job bbae243d-7212-43fa-b8d5-ca39d1149283 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:46:58"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "L46kdUxTcbk",
+      "source_title": "OpenComputers: 3D Printer Preview",
+      "source_channel": "Mighty Pirates",
+      "error": "Job 79470641-4d34-4edc-8905-2e95eb94a275 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:47:53"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "OPMaBFNdSHI",
+      "source_title": "AMD Ryzen 9 6900HX Gameplay Benchmarks [Gaming Test with Radeon 680M]",
+      "source_channel": "Team Pandory",
+      "error": "Job 6c9f286b-5918-454b-9822-b093f80ccfb1 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:52:50"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "pq8MDEU9YNU",
+      "source_title": "Tarkov Season 1 With NO Graphics Card?! | Ryzen 7 8700G APU Benchmark",
+      "source_channel": "pyurologie",
+      "error": "Job 7c081234-43dd-446d-b33d-7f749a9e6b17 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:55:05"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "8GN9D-OnG-A",
+      "source_title": "Fish Shell Tips and Tricks (Can Your Shell Do This?)",
+      "source_channel": "DistroTube",
+      "error": "Job dd9b8b6a-8023-45d3-b45b-7cdc991fbd4c failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-20T18:56:11"
     }
   ],
   "channels": {
