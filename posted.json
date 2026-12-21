@@ -6829,6 +6829,14 @@
       "source_channel": "DistroTube",
       "error": "Job dd9b8b6a-8023-45d3-b45b-7cdc991fbd4c failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
       "ts": "2026-12-20T18:56:11"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "X7mIfM6M6yg",
+      "source_title": "I Tested the NEW Kode Dot : Is It Actually Worth It?",
+      "source_channel": "Talking Sasquach",
+      "error": "Job fbeae04e-5115-458c-bc27-89ebb0560b63 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] X7mIfM6M6yg: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-21T22:01:51"
     }
   ],
   "channels": {
