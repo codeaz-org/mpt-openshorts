@@ -6837,6 +6837,118 @@
       "source_channel": "Talking Sasquach",
       "error": "Job fbeae04e-5115-458c-bc27-89ebb0560b63 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] X7mIfM6M6yg: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
       "ts": "2026-12-21T22:01:51"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "6T6MnCSHKJ0",
+      "source_title": "10 Minute Gpt 6.3 Astra 3D Websites + Automate AI Client Outreach To Sell AI Websites",
+      "source_channel": "Anti-Job University Media",
+      "error": "Job ff1de83e-55e2-41f3-abf4-1b72c296016b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (10/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:15:50"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "3Ux53kRJwt8",
+      "source_title": "ChatGPT Skydive: Control Your Mac With Just Your Voice",
+      "source_channel": "The Tech Girl",
+      "error": "Job ae1353a3-215b-48db-8ae9-b8494b77df4e failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:16:47"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "6xv1KvCMF1Q",
+      "source_title": "How to Install Tableau and Create First Visualization | Tableau Tutorials for Beginners",
+      "source_channel": "Alex The Analyst",
+      "error": "Job 6bbc1783-961d-4f56-85f9-0277f5e03b74 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:17:46"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "WUeBzT43JyY",
+      "source_title": "Installing Jupyter Notebooks/Anaconda | Python for Beginners",
+      "source_channel": "Alex The Analyst",
+      "error": "Job c9e1f338-a7eb-40fb-9bc5-80c6167c1a5d failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:18:33"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "spC8aFCpHDU",
+      "source_title": "How To Run VMs on a Synology NAS [Building Virtual Machines]",
+      "source_channel": "Tech With Emilio",
+      "error": "Job 8aa97a26-0b0f-45c5-a1f3-7dd6e7bb21f3 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:19:30"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "bM2UrI_8OdY",
+      "source_title": "TrueNAS vs Synology: Which NAS is Right for Your Needs?",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 2d9f339d-848b-4d2d-82fb-4e3b0d3ca355 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:20:48"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "nuRtxK6MBfU",
+      "source_title": "Buying A NAS? Watch This First (2026 Guide)",
+      "source_channel": "Mackey Tech",
+      "error": "Job 2afcad98-81e1-4aaa-90a4-2901f6309146 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:21:56"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "iR3BqL0_7J4",
+      "source_title": "How to Create a Volume and Storage Pool on a Synology NAS (plus Synology Hybrid Raid Overview)",
+      "source_channel": "Tech With Emilio",
+      "error": "Job 08ef5c65-f31d-4f34-913a-0fa08806be56 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:22:43"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "P8rrhZTPEAQ",
+      "source_title": "99% of Developers Don't Get PostgreSQL",
+      "source_channel": "The Coding Gopher",
+      "error": "Job 4d139bab-6106-43b1-8d4d-8bb68d1a14e8 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:23:30"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "fZSdgvLxdAM",
+      "source_title": "Build AI Agent Memory with Just Python from SCRATCH (No Database or Framework!)",
+      "source_channel": "Sunny Solanki - CoderzColumn",
+      "error": "Job 6927b3db-5b1d-4a00-a4e6-a99573ba8e1c failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (1/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:24:49"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "dfeF0ZGgTq8",
+      "source_title": "Best AI NAS for Home in 2026: Complete Guide to the Zettlab AI Smart Storage NAS",
+      "source_channel": "Tech With Emilio",
+      "error": "Job c305327c-1862-429f-88a7-09c56ee75317 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:25:56"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "UK2fqp4RJJg",
+      "source_title": "How I Build and Publish Websites for FREE Using Google Gemini + Netlify",
+      "source_channel": "Yuri Souza",
+      "error": "Job 3be78e34-ffb7-464c-948b-cbf9c5110351 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:26:43"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "devbQlSRdtU",
+      "source_title": "Drupal 12 Quick Start: Build a Site with Drupal Flake and Mercury Styler",
+      "source_channel": "Freelock",
+      "error": "Job b17351c5-7762-45ef-9098-4842f36d6e9a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:27:40"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "144CM5drh08",
+      "source_title": "What is Proxmox and Why Should You Use It?",
+      "source_channel": "The Linux Cast",
+      "error": "Job 268c8d01-5eb7-4406-8b1a-ca310938996f failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-22T20:28:27"
     }
   ],
   "channels": {
