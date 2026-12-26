@@ -7077,6 +7077,110 @@
       "source_channel": "Kris Occhipinti",
       "error": "Job 55a42cc0-e819-4619-86b2-80ae01d6d26b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
       "ts": "2026-12-25T19:41:46"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "IZPrNY1I1NE",
+      "source_title": "10 Ways I Actually Use Meta Muse AI (It Saved Me $800)",
+      "source_channel": "The Tech Girl",
+      "error": "Job a12834c4-407d-4360-9b33-378171847e72 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:43:36"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "jYyn5eRArPY",
+      "source_title": "Outages, Security Gaps, and a Crisis Nobody Can Ignore",
+      "source_channel": "Cloud Computing Insider",
+      "error": "Job f2de21f7-8b43-4dd5-977d-2d23f4423021 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:45:15"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "D_mon7m8vcs",
+      "source_title": "Self-Host SuiteCRM Like a Pro",
+      "source_channel": "The Tech Rants",
+      "error": "Job c558abe1-c2b7-4b43-a866-2348609e0f31 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:46:44"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "MQGozZzHUwQ",
+      "source_title": "OSCP - Taking Notes & Resources",
+      "source_channel": "John Hammond",
+      "error": "Job 99289c4b-b0bc-46b1-9066-f2b6dada319a failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:48:28"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "nDBHhz00vjI",
+      "source_title": "How to Run a Full Monero Node Over Tor",
+      "source_channel": "Mental Outlaw",
+      "error": "Job afef9f48-aaf4-450c-91b6-e5acbc52a423 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] nDBHhz00vjI: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-26T19:48:51"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "_F1pq6TmK9w",
+      "source_title": "How To Secure Your Arch Server | Critical!",
+      "source_channel": "Peter Tech",
+      "error": "Job e92989ab-f7b1-4221-8296-89760cf06a08 failed: \u2705 Enabled: split_layout, active_speaker | \u26a0\ufe0f Burned-in subtitle check failed (Server disconnected without sending a response.) \u2014 captions as usual. | Process failed with exit code 1",
+      "ts": "2026-12-26T19:51:35"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "M3tqYJ9S_J8",
+      "source_title": "Grist: The Open Source Self-Hosted Spreadsheet with Database Superpowers",
+      "source_channel": "Lawrence Systems",
+      "error": "Job f923ead6-ff58-4bdc-8494-73da23e33389 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] M3tqYJ9S_J8: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-26T19:52:03"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "zK-yy6C2Nck",
+      "source_title": "Self-hosting fonts explained (including Google fonts) // @font-face tutorial",
+      "source_channel": "Kevin Powell",
+      "error": "Job 64d6290f-f6e1-41ef-a638-251eca50d371 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:54:17"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "Es0JCkbUGSI",
+      "source_title": "How to Install Postiz | Step-by-step Newbie-Friendly Guide | 2026",
+      "source_channel": "Di \u00d8",
+      "error": "Job c8a6e194-4dc7-4ad1-b6fc-ce157bf210c9 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:55:14"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "-9gXP6aaayw",
+      "source_title": "Tutorial: Using Tailscale Overlay Network VPN with the Self Hosted Headscale Controller",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 73bde1c1-dbd7-4338-b9eb-262c10ff5912 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:56:21"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "z6IhdXa8zKE",
+      "source_title": "Getting Started With MSP & IT Documentation, Best Practices, Tips & Tools",
+      "source_channel": "Lawrence Systems",
+      "error": "Job 3ac1a32a-5047-4930-9c64-2fa3fd669179 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T19:57:19"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "dNJUkMNMe3Q",
+      "source_title": "Nextcloud - You Own Your Cloud",
+      "source_channel": "The Linux Cast",
+      "error": "Job 60070acd-ca88-4c00-87cd-5c91f6979b11 failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-26T20:00:07"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "PS0UXnR-9Ok",
+      "source_title": "Nakama Game Server Tutorial for Raspberry Pi Beginners",
+      "source_channel": "The Tech Rants",
+      "error": "Job a2497f06-9de4-425d-8393-0e02d79fd7c7 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] PS0UXnR-9Ok: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-26T20:00:30"
     }
   ],
   "channels": {
