@@ -7181,6 +7181,30 @@
       "source_channel": "The Tech Rants",
       "error": "Job a2497f06-9de4-425d-8393-0e02d79fd7c7 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] PS0UXnR-9Ok: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
       "ts": "2026-12-26T20:00:30"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "OwHNZ-5pe6s",
+      "source_title": "New ChatGPT Update Reads Handwriting With NO Ink! (5 Features)",
+      "source_channel": "The Tech Girl",
+      "error": "Job c684b77f-1cd4-4899-8216-b00494d6f4ec failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] OwHNZ-5pe6s: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-27T18:55:38"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "8E8sUNHdzG8",
+      "source_title": "Layin' down Pipes like a Unix Chad",
+      "source_channel": "Luke Smith",
+      "error": "Job c49e261c-7286-4667-88d3-31f08916ca8b failed: \u2705 Enabled: split_layout, active_speaker | \ud83d\udcac No burned-in subtitle track (0/12 frames with text). | Process failed with exit code 1",
+      "ts": "2026-12-27T18:56:31"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "8nFgCRnYMj8",
+      "source_title": "Android App Compiling from the Shell",
+      "source_channel": "Kris Occhipinti",
+      "error": "Job 6b4176ed-b8da-43ee-aa32-b5f72a707902 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] 8nFgCRnYMj8: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-27T18:56:57"
     }
   ],
   "channels": {
