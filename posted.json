@@ -7205,6 +7205,60 @@
       "source_channel": "Kris Occhipinti",
       "error": "Job 6b4176ed-b8da-43ee-aa32-b5f72a707902 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] 8nFgCRnYMj8: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
       "ts": "2026-12-27T18:56:57"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "3qxQCVE9NO8",
+      "source_title": "Strata vs Magnitude: Best Local LLM Engine for Every VRAM & RAM Combo",
+      "source_channel": "Deep Learning Done Dirt Cheap",
+      "source_url": "https://www.youtube.com/watch?v=3qxQCVE9NO8",
+      "clip_index": 0,
+      "clip_title": "Run Fast AI Models on Cheap DDR4 RAM Instead of Expensive GPUs",
+      "job_id": "b1380f89-6f03-4754-ba94-750fe1d06bd2",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b34296a131484acae2efc97",
+        "via": "buffer"
+      },
+      "ts": "2026-12-29T21:43:17"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "3qxQCVE9NO8",
+      "source_title": "Strata vs Magnitude: Best Local LLM Engine for Every VRAM & RAM Combo",
+      "source_channel": "Deep Learning Done Dirt Cheap",
+      "source_url": "https://www.youtube.com/watch?v=3qxQCVE9NO8",
+      "clip_index": 1,
+      "clip_title": "RTX 5090 vs Dual 3090: The Ultimate AI Hardware Performance Test",
+      "job_id": "b1380f89-6f03-4754-ba94-750fe1d06bd2",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b34297f816c717eb752d96b",
+        "via": "buffer"
+      },
+      "ts": "2026-12-29T21:43:37"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "3qxQCVE9NO8",
+      "source_title": "Strata vs Magnitude: Best Local LLM Engine for Every VRAM & RAM Combo",
+      "source_channel": "Deep Learning Done Dirt Cheap",
+      "source_url": "https://www.youtube.com/watch?v=3qxQCVE9NO8",
+      "clip_index": 2,
+      "clip_title": "Strata vs Magnitude: Which AI Inference Engine Should You Install?",
+      "job_id": "b1380f89-6f03-4754-ba94-750fe1d06bd2",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b34299df825697b22738c64",
+        "via": "buffer"
+      },
+      "ts": "2026-12-29T21:44:08"
     }
   ],
   "channels": {
@@ -7473,6 +7527,13 @@
       "clips_kept": 3,
       "clips_rejected": 0,
       "last_seen": "2026-12-01T04:36:01"
+    },
+    "UCDSN_-BUTv8iGqgeZILnnAA": {
+      "name": "Deep Learning Done Dirt Cheap",
+      "sources_used": 1,
+      "clips_kept": 3,
+      "clips_rejected": 0,
+      "last_seen": "2026-12-29T21:42:50"
     }
   }
 }
