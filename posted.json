@@ -7259,6 +7259,102 @@
         "via": "buffer"
       },
       "ts": "2026-12-29T21:44:08"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "G9gvq0n7X68",
+      "source_title": "Day 18 - Docker Compose and Multi-Container Setup | Docker for Beginners",
+      "source_channel": "MakDevEasy",
+      "error": "Job 8615344e-80f4-493b-b4dc-6f22c6211773 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] G9gvq0n7X68: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:39:04"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "0jKqy-qMJ5g",
+      "source_title": "How to Add Users to Your IOT Devices",
+      "source_channel": "Kris Occhipinti",
+      "error": "Job ccbabf65-266b-41ca-ad6a-8868d887f4ca failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] 0jKqy-qMJ5g: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:39:28"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "-7TJArk1-bc",
+      "source_title": "The Burning Of Anna's Archive",
+      "source_channel": "Mental Outlaw",
+      "error": "Job 412b1bd1-3bfd-43ce-b406-d1f7b9c5a731 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] -7TJArk1-bc: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:39:52"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "zdDAZr-Z4m8",
+      "source_title": "This $15 Spy Detector Runs a Full TV Station",
+      "source_channel": "Talking Sasquach",
+      "error": "Job 08ff84fe-6a2a-4961-bf35-8acd8d3566b6 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] zdDAZr-Z4m8: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:40:16"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "PIqdOhZbBhg",
+      "source_title": "9 Linux Predictions That Sound Insane",
+      "source_channel": "Linux Network Lab",
+      "error": "Job 6b7513c9-c1ab-4d24-b1e5-edf75d0254d6 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] PIqdOhZbBhg: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:40:40"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "TCcPqhRaJqc",
+      "source_title": "Zig Language | Thoughts After 2 Years",
+      "source_channel": "codingjerk",
+      "error": "Job 9f6b3aad-be90-44a3-a5d3-91af4bbadb47 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] TCcPqhRaJqc: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:41:03"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "v9wd8huX1mI",
+      "source_title": "Wire Uncut Ep.6 | XWiki | Open Source Tools for Knowledge and Privacy",
+      "source_channel": "Wire",
+      "error": "Job 0d0f9e29-0896-4199-9734-3862252a9e90 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] v9wd8huX1mI: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:41:27"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "hhmvZwQ9bJU",
+      "source_title": "The White House Endorses Rust",
+      "source_channel": "Mental Outlaw",
+      "error": "Job 0d15123a-4ea0-4953-aa06-33f37bf997dd failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] hhmvZwQ9bJU: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:41:51"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "nBhma5I3vh0",
+      "source_title": "The Second Coming of Mobile UI - Rust Native",
+      "source_channel": "Anderslum",
+      "error": "Job 629b591f-9559-42da-9c54-63e7fc189de7 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] nBhma5I3vh0: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:42:15"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "WXlActISQ1E",
+      "source_title": "Learn vulkan ash with rust 11",
+      "source_channel": "Codotaku",
+      "error": "Job de55797e-6969-4bc9-a18b-374a9ecfe28c failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] WXlActISQ1E: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:42:39"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "_UZKNK3DZJo",
+      "source_title": "Samourai Wallet on Discovering BTC, Samourai's Privacy Tools, Samourai's ZeroLink Implementation",
+      "source_channel": "Bitrefill",
+      "error": "Job 18bad078-bac3-43c8-81aa-0d0e9b27e29d failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] _UZKNK3DZJo: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:43:03"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "5_gQQL1Gxlc",
+      "source_title": "LeftWM Is A Tiling Window Manager Written In Rust",
+      "source_channel": "DistroTube",
+      "error": "Job e2dd1ba0-b6cd-401b-950b-3b7dcd5d5079 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] 5_gQQL1Gxlc: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2026-12-30T20:43:27"
     }
   ],
   "channels": {
