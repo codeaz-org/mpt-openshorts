@@ -7355,6 +7355,60 @@
       "source_channel": "DistroTube",
       "error": "Job e2dd1ba0-b6cd-401b-950b-3b7dcd5d5079 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] 5_gQQL1Gxlc: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
       "ts": "2026-12-30T20:43:27"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "24gDkBh8lKg",
+      "source_title": "This GitHub Repo (Bloodshot) Is Blowing Up Right Now! (i wish someone showed me this sooner)",
+      "source_channel": "Create With AI",
+      "source_url": "https://www.youtube.com/watch?v=24gDkBh8lKg",
+      "clip_index": 0,
+      "clip_title": "This AI tool creates film commercials entirely using code",
+      "job_id": "a2d99163-e671-4d9a-b08a-9b476829bfda",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b36c8a35871fb99d5163b17",
+        "via": "buffer"
+      },
+      "ts": "2026-12-31T21:27:10"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "24gDkBh8lKg",
+      "source_title": "This GitHub Repo (Bloodshot) Is Blowing Up Right Now! (i wish someone showed me this sooner)",
+      "source_channel": "Create With AI",
+      "source_url": "https://www.youtube.com/watch?v=24gDkBh8lKg",
+      "clip_index": 1,
+      "clip_title": "How to adapt professional car commercials for mobile screens",
+      "job_id": "a2d99163-e671-4d9a-b08a-9b476829bfda",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b36c8c31ce30ac4b7b20f6a",
+        "via": "buffer"
+      },
+      "ts": "2026-12-31T21:27:42"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "24gDkBh8lKg",
+      "source_title": "This GitHub Repo (Bloodshot) Is Blowing Up Right Now! (i wish someone showed me this sooner)",
+      "source_channel": "Create With AI",
+      "source_url": "https://www.youtube.com/watch?v=24gDkBh8lKg",
+      "clip_index": 2,
+      "clip_title": "How to use Claude Code to track motion graphics on moving cars",
+      "job_id": "a2d99163-e671-4d9a-b08a-9b476829bfda",
+      "youtube": {
+        "error": "YouTubeUploadError: refresh token rejected (('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})). Re-mint it with NICHE=codeaz python get_youtube_token.py. If the OAuth consent screen is still in Testing, Google expires refresh tokens after 7 days -- publish the app to stop that recurring."
+      },
+      "tiktok": {
+        "post_id": "6b36c8d85871fb99d516471d",
+        "via": "buffer"
+      },
+      "ts": "2026-12-31T21:28:02"
     }
   ],
   "channels": {
@@ -7584,10 +7638,10 @@
     },
     "UCC6nGrp8G1v_BQNwcvyXArQ": {
       "name": "Create With AI",
-      "sources_used": 1,
-      "clips_kept": 3,
+      "sources_used": 2,
+      "clips_kept": 6,
       "clips_rejected": 0,
-      "last_seen": "2026-11-21T21:13:24"
+      "last_seen": "2026-12-31T21:26:28"
     },
     "UCnUYZLuoy1rq1aVMwx4aTzw": {
       "name": "Chrome for Developers",
