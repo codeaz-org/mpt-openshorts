@@ -7409,6 +7409,14 @@
         "via": "buffer"
       },
       "ts": "2026-12-31T21:28:02"
+    },
+    {
+      "niche": "opensource-projects",
+      "source_video_id": "CHQpTRIqntk",
+      "source_title": "Local AI explained: run it free and private (full setup)",
+      "source_channel": "Nidhi Singh",
+      "error": "Job 5cf7230d-06ca-4532-ae8b-c9c6f231cf43 failed: raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info()) | yt_dlp.utils.DownloadError: ERROR: [youtube] CHQpTRIqntk: Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | Process failed with exit code 1",
+      "ts": "2027-01-01T22:25:11"
     }
   ],
   "channels": {
